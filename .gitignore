@@ -27,7 +27,9 @@ migrate_working_dir/
 **/doc/api/
 **/ios/Flutter/.last_build_id
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
+.packages
 .pub-cache/
 .pub/
 /build/
@@ -43,3 +45,34 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# ADDED: Additional Android build files to ignore
+android/.gradle/
+android/captures/
+android/local.properties
+android/app/build/
+android/build/
+
+# ADDED: iOS build files to ignore
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/DerivedData/
+ios/Runner/GeneratedPluginRegistrant.*
+ios/ServiceDefinitions.json
+
+# ADDED: Web build files
+web/flutter_service_worker.js
+
+# ADDED: Environment and config files (if you have any)
+.env
+.env.local
+*.env
+
+# ADDED: Firebase config files (uncomment if you want to keep them private)
+# android/app/google-services.json
+# ios/Runner/GoogleService-Info.plist
