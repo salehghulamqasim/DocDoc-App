@@ -6,7 +6,8 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 class TextStyles {
   static TextStyle font24BlackBold = TextStyle(
     fontSize: 24.sp,
-    fontWeight: FontWeightHelper.bold,
+    fontWeight:
+        FontWeightHelper.bold, //these helper from font_weight_helper.dart file
     color: Colors.black,
   );
 

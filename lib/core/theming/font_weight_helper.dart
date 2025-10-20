@@ -10,3 +10,6 @@ class FontWeightHelper {
   static const FontWeight bold = FontWeight.w700;
   static const FontWeight extraBold = FontWeight.w800;
 }
+
+//bcuz the figma design had bold thin light regular naming for text weights
+//so we crated helper to do so . the weight name and number taken from flutter weight class documentation
